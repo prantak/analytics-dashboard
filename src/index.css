@@ -1,0 +1,29 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #080909;
+  --bg2: #0d0f0f;
+  --card: #111414;
+  --border: #1e2222;
+  --border2: #252a2a;
+  --gold: #c9a84c;
+  --gold2: #e8c97a;
+  --gold-dim: rgba(201,168,76,0.12);
+  --text: #e8e4dc;
+  --muted: #6b7170;
+  --green: #4caf88;
+  --red: #f87171;
+  --blue: #4c8fcf;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-weight: 300;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
